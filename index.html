@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ArbitrageX — Catch Crypto Price Gaps Effortlessly</title>
+  <meta name="description" content="A sleek demo homepage for a crypto arbitrage platform. Replace brand copy with your own." />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Top Announcement -->
+  <div class="bar">
+    <div class="container bar__inner">
+      <span class="bar__text">Demo template .This is not the real website oo</span>
+      <a href="#faq" class="bar__cta">Read disclaimer</a>
+    </div>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Homepage">
+        <img src="assets/img/logo.svg" alt="Brand Logo" class="brand__logo" />
+        <span class="brand__name">ArbitrageX</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" aria-expanded="false" aria-label="Open menu">
+          <span class="nav__line"></span>
+          <span class="nav__line"></span>
+          <span class="nav__line"></span>
+        </button>
+        <ul class="nav__list">
+          <li><a href="#features" class="nav__link">Features</a></li>
+          <li><a href="#how" class="nav__link">How it works</a></li>
+          <li><a href="#rewards" class="nav__link">Rewards</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <div class="nav__ctas">
+          <a class="btn btn--ghost" href="#demo">View Demo</a>
+          <a class="btn btn--primary" href="#get-started">Get Started</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1 class="hero__title">
+          Catch <span class="grad">Crypto Price Gaps</span>.<br/>
+          Do it <em>effortlessly</em>.
+        </h1>
+        <p class="hero__subtitle">
+          Scan exchanges, spot spread, and execute simulated arbitrage flows in one place.
+        </p>
+        <div class="hero__actions">
+          <a href="#get-started" class="btn btn--primary btn--lg">Start Free</a>
+          <a href="#how" class="btn btn--ghost btn--lg">See how it works</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="stat__num" data-count="0.0" data-target="0"></div>
+            <div class="stat__label">Commission (demo)</div>
+          </div>
+          <div class="stat">
+            <span><div class="stat__num" data-count="0" data-target="256">256-bit</div>
+            <div class="stat__label">Encryption at rest</div></span>
+          </div>
+          <div class="stat">
+            <div class="stat__num" data-count="0" data-target="7">7d</div>
+            <div class="stat__label">Activity rewards cycle</div>
+          </div>
+        </div>
+
+        <p class="hero__disclaimer">This is a front‑end demo.</p>
+      </div>
+
+      <div class="hero__viz card reveal">
+        <div class="ticker" role="region" aria-label="Sample price ticker">
+          <div class="ticker__row">
+            <span class="coin">BTC</span>
+            <span class="price" data-tick>₿ 67,842</span>
+            <span class="chip chip--up" data-chip>+2.4%</span>
+          </div>
+          <div class="ticker__row">
+            <span class="coin">ETH</span>
+            <span class="price" data-tick>Ξ 2,591</span>
+            <span class="chip chip--down" data-chip>-0.6%</span>
+          </div>
+          <div class="ticker__row">
+            <span class="coin">SOL</span>
+            <span class="price" data-tick>◎ 154.20</span>
+            <span class="chip chip--up" data-chip>+1.1%</span>
+          </div>
+          <div class="divider"></div>
+          <div class="flow">
+            <div class="flow__step"><span class="dot"></span>Scan</div>
+            <div class="flow__pipe"></div>
+            <div class="flow__step"><span class="dot"></span>Compare</div>
+            <div class="flow__pipe"></div>
+            <div class="flow__step"><span class="dot"></span>Execute</div>
+          </div>
+          <button class="btn btn--primary btn--block" id="simulate">Simulate Arbitrage</button>
+          <p class="mini">No wallets connected in this demo. Animation only.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <h2 class="section__title">Everything you need to seize the spread</h2>
+      <p class="section__subtitle">The tagline will be placed here.</p>
+
+      <div class="grid features__grid">
+        <article class="card feature reveal">
+          <div class="icon icon--circle">
+            <!-- radar icon -->
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-7-7V3Zm0 4a5 5 0 1 0 5 5h-2a3 3 0 1 1-3-3V7Zm0 4a1 1 0 1 0 1 1h-1v-1Z"/></svg>
+          </div>
+          <h3>One‑click scans</h3>
+          <p>Run simulated scans across multiple markets to visualize potential price gaps.</p>
+        </article>
+
+        <article class="card feature reveal">
+          <div class="icon icon--circle">
+            <!-- key icon -->
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3a5 5 0 1 0 4.472 2.894l3.317 3.317-1.414 1.414-1.06-1.06-1.414 1.414 1.06 1.06-1.414 1.415-1.06-1.061-1.415 1.414-1.06-1.06A5 5 0 0 0 14 3Zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6Z"/></svg>
+          </div>
+          <h3>Non‑custodial by design</h3>
+          <p>This Demo shows UX without requesting passwords, phrases, or private keys.</p>
+        </article>
+
+        <article class="card feature reveal">
+          <div class="icon icon--circle">
+            <!-- shield icon -->
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.438 9.531 8 11 4.563-1.469 8-6 8-11V5l-8-3Z"/></svg>
+          </div>
+          <h3>Security‑first UI</h3>
+          <p>Clear warnings & disclaimers sections to keep expectations accurate.</p>
+        </article>
+
+        <article class="card feature reveal">
+          <div class="icon icon--circle">
+            <!-- gift icon -->
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7h-2.18A3 3 0 0 0 12 5a3 3 0 0 0-5.82 2H4v4h16V7Zm-9-2a1 1 0 0 1 1 1v1H9a1 1 0 1 1 0-2h2Zm4 0a1 1 0 0 1 0 2h-2V6a1 1 0 0 1 1-1h1ZM4 13v6h7v-6H4Zm9 0v6h7v-6h-7Z"/></svg>
+          </div>
+          <h3>Weekly rewards</h3>
+          <p>Showcase an activity‑based rewards concept—purely illustrative.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section section--alt" id="how">
+    <div class="container">
+      <h2 class="section__title">How it works</h2>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="step__num">1</span>
+          <h3>Connect</h3>
+          <p>You’d connect a wallet/API. This demo keeps it strictly front‑end.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step__num">2</span>
+          <h3>Scan markets</h3>
+          <p>Simulate scanning multiple venues/websites and get a visual of price differences.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step__num">3</span>
+          <h3>Execute & track</h3>
+          <p>Show an example arbitrage route</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rewards -->
+  <section class="section" id="rewards">
+    <div class="container">
+      <h2 class="section__title">Activity rewards (illustrative only)</h2>
+      <div class="grid rewards__grid">
+        <div class="card reveal">
+          <h3>Trade to earn</h3>
+          <p>In finished product you might earn points for trading.</p>
+          <div class="meter">
+            <div class="meter__bar" style="width:40%"></div>
+          </div>
+          <p class="mini">Tip: Replace this with real metrics from your backend.</p>
+        </div>
+        <div class="card reveal">
+          <h3>Transparent policies</h3>
+          <ul class="list">
+            <li>No “risk‑free” claims—always disclose execution risk.</li>
+            <li>Show fees, slippage assumptions, and latency.</li>
+            <li>Let users export their activity history.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt" id="faq">
+    <div class="container">
+      <h2 class="section__title">FAQ & disclaimers</h2>
+      <div class="faq">
+        <details class="faq__item reveal">
+          <summary>Is arbitrage really risk‑free?</summary>
+          <p>No. Real arbitrage can fail due to fees, latency, liquidity, failed transfers, and price moves. Avoid making absolute guarantees.</p>
+        </details>
+        <details class="faq__item reveal">
+          <summary>Does this template connect to my wallet?</summary>
+          <p>Not in this demo. It’s a static front‑end you can brand and wire to your own backend later.</p>
+        </details>
+        <details class="faq__item reveal">
+          <summary>Can I use this commercially?</summary>
+          <p>Yes, but replace all placeholder text, visuals, and the “ArbitrageX” name with your own brand and legal copy.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section class="section" id="get-started">
+    <div class="container cta card reveal">
+      <div>
+        <h2 class="section__title">Ready to build your version?</h2>
+        <p>A link to get started and contact is created here</p>
+      </div>
+      <div class="cta__actions">
+        <a class="btn btn--primary btn--lg" href="#top">Get Started</a>
+        <a class="btn btn--ghost btn--lg" href="#contact">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/img/logo.svg" alt="Brand Logo" class="brand__logo brand__logo--sm" />
+        <strong>ArbitrageX</strong>
+        <p class="mini">Demo template for Owonifari Stephen.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#rewards">Rewards</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer__social">
+        <a href="#" aria-label="Twitter" class="social__link">@collectYourSol</a>
+        <a href="#" aria-label="Email" class="social__link">Owonifari@gmail.com</a>
+      </div>
+    </div>
+    <div class="container footer__copy">
+      <p>© <span id="year"></span> Collect your SOL As you no need am. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
